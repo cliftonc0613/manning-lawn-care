@@ -180,7 +180,7 @@
 
         /* Hero Section */
         .hero {
-            min-height: 100vh;
+            min-height: 75vh;
             display: flex;
             align-items: center;
             position: relative;
@@ -730,10 +730,10 @@
         }
 
         .contact-card-icon {
-            width: 50px;
-            height: 50px;
+            width: 60px;
+            height: 60px;
             background: linear-gradient(135deg, var(--forest), var(--moss));
-            border-radius: 12px;
+            border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -743,7 +743,12 @@
         .contact-card-icon svg {
             width: 24px;
             height: 24px;
-            fill: var(--meadow);
+            fill: white;
+        }
+        
+        .contact-card-icon .material-icons {
+            color: white !important;
+            font-size: 28px !important;
         }
 
         .contact-card h3 {
@@ -826,6 +831,114 @@
             width: 24px;
             height: 24px;
             fill: var(--moss);
+        }
+        
+        /* Contact Details Grid */
+        .contact-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .business-hours,
+        .why-choose-us {
+            background: var(--warm-white);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(26, 58, 47, 0.08);
+        }
+        
+        .details-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--forest), var(--moss));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+        
+        .details-icon .material-icons {
+            color: white;
+            font-size: 24px;
+        }
+        
+        .business-hours h3,
+        .why-choose-us h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.35rem;
+            color: var(--forest);
+            margin-bottom: 1rem;
+        }
+        
+        .hours-list {
+            list-style: none;
+        }
+        
+        .hours-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(26, 58, 47, 0.08);
+            color: var(--text);
+        }
+        
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .benefits-list {
+            list-style: none;
+        }
+        
+        .benefits-list li {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.5rem 0;
+            color: var(--text);
+        }
+        
+        .benefits-list li .material-icons {
+            color: var(--moss);
+            font-size: 20px;
+        }
+        
+        /* Facebook Button */
+        .contact-social {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        .btn-facebook {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #1877F2;
+            color: white;
+            padding: 0.875rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-facebook:hover {
+            background: #166fe5;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(24, 119, 242, 0.4);
+        }
+        
+        .btn-facebook svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
         }
 
         /* Footer */
@@ -1190,40 +1303,86 @@
             <div class="section-header fade-in">
                 <span class="section-label">Get In Touch</span>
                 <h2 class="section-title">Ready for a Beautiful Lawn?</h2>
-                <p class="contact-description">Let's talk about your lawn care needs. Give us a call for a free estimate – we're happy to answer any questions.</p>
+                <p class="contact-description">Let's talk about your lawn care needs. Reach out today for a free estimate. We're here to answer your questions and create a custom plan for your lawn.</p>
             </div>
+            
+            <!-- Contact Cards -->
             <div class="contact-cards fade-in">
                 <div class="contact-card">
                     <div class="contact-card-icon">
-                        <span class="material-icons" style="font-size: 24px; color: var(--meadow);">phone</span>
+                        <span class="material-icons">phone</span>
                     </div>
-                    <h3>Phone</h3>
+                    <h3>Call Us</h3>
                     <p><a href="tel:+18643286930">(864) 328-6930</a></p>
                 </div>
                 <div class="contact-card">
                     <div class="contact-card-icon">
-                        <span class="material-icons" style="font-size: 24px; color: var(--meadow);">location_on</span>
+                        <span class="material-icons">email</span>
                     </div>
-                    <h3>Service Area</h3>
-                    <p>Anderson, SC & Surrounding Areas</p>
+                    <h3>Email Us</h3>
+                    <p><a href="mailto:info@manninglawncare.com">info@manninglawncare.com</a></p>
                 </div>
                 <div class="contact-card">
                     <div class="contact-card-icon">
-                        <span class="material-icons" style="font-size: 24px; color: var(--meadow);">public</span>
+                        <span class="material-icons">location_on</span>
                     </div>
-                    <h3>Find Us</h3>
-                    <p><a href="https://www.facebook.com/" target="_blank">Facebook</a> • <a href="https://www.homeadvisor.com/" target="_blank">HomeAdvisor</a></p>
+                    <h3>Visit Us</h3>
+                    <p>Anderson, SC</p>
                 </div>
             </div>
-            <div class="contact-cta fade-in">
-                <div class="contact-cta-content">
-                    <h3>Get Your Free Estimate Today</h3>
-                    <p>No obligation, no pressure – just honest advice and fair pricing.</p>
-                    <a href="tel:+18643286930" class="contact-phone">
-                        <span class="material-icons" style="font-size: 24px; color: var(--moss);">phone</span>
-                        (864) 328-6930
-                    </a>
+            
+            <!-- Business Hours & Why Choose Us -->
+            <div class="contact-details fade-in">
+                <div class="business-hours">
+                    <div class="details-icon">
+                        <span class="material-icons">schedule</span>
+                    </div>
+                    <h3>Business Hours</h3>
+                    <ul class="hours-list">
+                        <li><span>Monday - Friday</span><span>7:00 AM - 6:00 PM</span></li>
+                        <li><span>Saturday</span><span>8:00 AM - 4:00 PM</span></li>
+                        <li><span>Sunday</span><span>Closed</span></li>
+                    </ul>
                 </div>
+                
+                <div class="why-choose-us">
+                    <div class="details-icon">
+                        <span class="material-icons">eco</span>
+                    </div>
+                    <h3>Why Choose Manning Lawn Care?</h3>
+                    <ul class="benefits-list">
+                        <li>
+                            <span class="material-icons">check</span>
+                            <span>Reliable, on-time service every visit</span>
+                        </li>
+                        <li>
+                            <span class="material-icons">check</span>
+                            <span>Fully licensed and insured</span>
+                        </li>
+                        <li>
+                            <span class="material-icons">check</span>
+                            <span>Free, no-obligation estimates</span>
+                        </li>
+                        <li>
+                            <span class="material-icons">check</span>
+                            <span>Local, family-owned business</span>
+                        </li>
+                        <li>
+                            <span class="material-icons">check</span>
+                            <span>Satisfaction guaranteed</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="contact-social fade-in">
+                <a href="https://www.facebook.com/p/Manning-Lawn-Care-Service-100041307858289/" target="_blank" class="btn-facebook">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                    </svg>
+                    <span>Facebook</span>
+                </a>
             </div>
         </div>
     </section>
